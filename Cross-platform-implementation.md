@@ -14,7 +14,7 @@ Docs and more about reimplementation of this project in a cross-platform envirom
 
 * Show a splash screen
   * Hide the app content for privacy when outside app
-* iOS Password manager extension (see issue tracker)
+* iOS Password manager extension (see [Third Party Password Manager extensions](https://github.com/mozilla/firefox-ios/commit/2878e16ccf3b3c4ea7ae329fb166e87f20504a7c#diff-a05cccb716cc13b8050a64b97b1caffcR91))
 * Copy just specific fields (eg username, password etc)
 * USB interface for transferring files (ala VLC, iBooks and other apps)
 
