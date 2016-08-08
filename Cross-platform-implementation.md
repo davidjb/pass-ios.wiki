@@ -12,7 +12,7 @@ Docs and more about reimplementation of this project in a cross-platform envirom
 
 ## Future features
 
-* Show a splash screen
+* Show a splash screen ([example](https://stackoverflow.com/questions/36033088/react-native-or-ios-iphone-app-webview-splash-image))
   * Hide the app content for privacy when outside app
 * iOS Password manager extension (see [Third Party Password Manager extensions](https://github.com/mozilla/firefox-ios/commit/2878e16ccf3b3c4ea7ae329fb166e87f20504a7c#diff-a05cccb716cc13b8050a64b97b1caffcR91))
 * Copy just specific fields (eg username, password etc)
@@ -20,13 +20,14 @@ Docs and more about reimplementation of this project in a cross-platform envirom
 
 # Framework
 
-* Ionic Framework v2 <http://ionicframework.com/docs/v2/>
-  * Clipboard plugin <http://ionicframework.com/docs/v2/native/clipboard/>
-  * Dialogs <http://ionicframework.com/docs/v2/native/dialogs/>
-  * File <http://ionicframework.com/docs/v2/native/file/>
-  * Local Notifications <http://ionicframework.com/docs/v2/native/local-notifications/>
-  * Splashscreen <http://ionicframework.com/docs/v2/native/splashscreen/>
-  * TouchID <http://ionicframework.com/docs/v2/native/touchid/>
+* React Native <https://facebook.github.io/react-native/>
+  * Clipboard <https://facebook.github.io/react-native/docs/clipboard.html>
+  * Modal <https://facebook.github.io/react-native/docs/modal.html>
+  * Files <https://github.com/johanneslumpe/react-native-fs>
+  * Push/Local Notifications <https://facebook.github.io/react-native/docs/pushnotificationios.html>
+  * Splashscreen <https://github.com/remobile/react-native-splashscreen>
+  * Loading Spinner Overlays <https://github.com/niftylettuce/react-native-loading-spinner-overlay>
+  * TouchID <https://github.com/naoufal/react-native-touch-id>
 
 # Libraries
 
