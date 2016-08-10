@@ -36,7 +36,54 @@ Docs and more about reimplementation of this project in a cross-platform envirom
 
 ## Needed
 
-* SSH transport / management of keys
-* Git transport, storage, version control API
-* File access and management (eg the password repo)
-* Secure enclave / storage for keys/passphrases etc
+### SSH
+
+Requirements:
+
+ - [ ] SSH transport
+ - [ ] SSH key management
+
+Options to be evaluated:
+
+ - [mscdex/ssh2: SSH2 client and server modules written in pure JavaScript for node.js](https://github.com/mscdex/ssh2)
+
+### Git
+
+Requirements:
+
+TODO: Create this list
+
+Options to be evaluated:
+
+ - [nodegit/nodegit](https://github.com/nodegit/nodegit)
+
+It would be *fantastically* awesome if we could (somehow) incorporate the Git remote helper *git-remote-gcrypt* to be able to support (fully) encrypted remote repositories:
+
+ - [spwhitton/git-remote-gcrypt: git-remote-gcrypt: A git remote helper for GPG-encrypted remotes](https://github.com/spwhitton/git-remote-gcrypt)
+
+The above (code) consists entirely of (Bourne) Shell scripts so it may be fairly straightforward to port it to JavaScript.
+
+### Filesystem
+
+Requirements:
+
+TODO: Create this list
+
+Options:
+
+TODO: Create this list
+
+### Secure storage
+
+Requirements:
+
+ - [ ] Support iOS Secure Enclave for storing keys, passphrases, etc.
+
+Options:
+
+TODO: Create this list
+
+Links:
+
+ - [ios - How to use Secure Enclave without TouchID and Passcode? - Stack Overflow](http://stackoverflow.com/questions/34789388/how-to-use-secure-enclave-without-touchid-and-passcode)
+ - [Native Modules (iOS) – React Native](http://facebook.github.io/react-native/docs/native-modules-ios.html)
