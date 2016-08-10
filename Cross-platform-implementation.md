@@ -36,12 +36,20 @@ Docs and more about reimplementation of this project in a cross-platform envirom
 
 ## Needed
 
-### SSH
+In essence, we are implementing what the applications `git`, `scp`, `gpg` (and the
+OS itself) give us in a Linux environment.
+
+Cross-platform solutions (pure JavaScript) are preferred as this allows compatibility
+across iOS, Android (and future platforms).  However, if native code is required (or
+the only option), we can wrap other libraries.
+
+### SCP (SSH)
 
 Requirements:
 
- - [ ] SSH transport
- - [ ] SSH key management
+ - [ ] SCP transport for files/directories
+ - [ ] Identity management (eg public/private key store, passphrases for keys, username/password)
+ - [ ] Known hosts (host key checking)
 
 Options to be evaluated:
 
@@ -51,7 +59,11 @@ Options to be evaluated:
 
 Requirements:
 
-TODO: Create this list
+ - [ ] Git transport (git://, https://, ssh://)
+ - [ ] Cloning / pulling / pushing
+ - [ ] Identity management (see SCP, above)
+ - [ ] Checkouts (change branch/tag/commit)
+ - [ ] Commiting (for new/updated passwords)
 
 Options to be evaluated:
 
@@ -67,7 +79,11 @@ The above (code) consists entirely of (Bourne) Shell scripts so it may be fairly
 
 Requirements:
 
-TODO: Create this list
+ - [ ] (Securely) store GPG files on device (from SCP/Git)
+
+Optional: 
+
+ - [ ] Ability to associate metadata with files (eg app config for a password)
 
 Options:
 
