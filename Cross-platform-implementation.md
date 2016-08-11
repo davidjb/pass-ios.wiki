@@ -10,7 +10,7 @@ Docs and more about reimplementation of this project in a cross-platform envirom
 * Add/edit/generate passwords and store + perform git commits
 * Clear pasteboard after certain amount of time
 
-## Future features
+## Proposed app features
 
 * Show a splash screen ([example](https://stackoverflow.com/questions/36033088/react-native-or-ios-iphone-app-webview-splash-image))
   * Hide the app content for privacy when outside app
@@ -29,21 +29,29 @@ Docs and more about reimplementation of this project in a cross-platform envirom
   * Loading Spinner Overlays <https://github.com/niftylettuce/react-native-loading-spinner-overlay>
   * TouchID <https://github.com/naoufal/react-native-touch-id>
 
-# Libraries
-
-* [OpenPGP.js](https://github.com/openpgpjs/openpgpjs/): PGP for JavaScript
-* [Valet](https://github.com/Square/Valet): iOS keychain and secure TouchID-storage
-
-## Needed
+# Libraries & supporting code
 
 In essence, we are implementing what the applications `git`, `scp`, `gpg` (and the
 OS itself) give us in a Linux environment.
 
 Cross-platform solutions (pure JavaScript) are preferred as this allows compatibility
 across iOS, Android (and future platforms).  However, if native code is required (or
-the only option), we can wrap other libraries.
+the only option), we can wrap other libraries.  Like with all good projects, we might
+be the first ones attempting integration of these types of technologies so anything
+that doesn't exist might warrant release as it's own 'React Native' or JS packages.
 
-### SCP (SSH)
+## GPG
+
+Requirements:
+
+- [ ] Key storage and trust db management
+- [ ] Decryption and encryption of GPG files [key/passphrase]
+
+Options to be evaluated:
+
+* [OpenPGP.js](https://github.com/openpgpjs/openpgpjs/): PGP for JavaScript
+
+## SCP (SSH)
 
 Requirements:
 
@@ -55,7 +63,7 @@ Options to be evaluated:
 
  - [mscdex/ssh2: SSH2 client and server modules written in pure JavaScript for node.js](https://github.com/mscdex/ssh2)
 
-### Git
+## Git
 
 Requirements:
 
@@ -75,29 +83,39 @@ It would be *fantastically* awesome if we could (somehow) incorporate the Git re
 
 The above (code) consists entirely of (Bourne) Shell scripts so it may be fairly straightforward to port it to JavaScript.
 
-### Filesystem
+## Filesystem
 
 Requirements:
 
- - [ ] (Securely) store GPG files on device (from SCP/Git)
+ - [ ] Read and write files on device (eg pass store from SCP/Git)
+ - [ ] Folder structure
+ - [ ] Ability to copy files to/from app via USB (like iBooks/VLC etc)
 
 Optional: 
 
- - [ ] Ability to associate metadata with files (eg app config for a password)
+ - [ ] Ability to associate metadata with files (eg site logo for a password
+       or other app-specific settings)
 
 Options:
 
 TODO: Create this list
 
-### Secure storage
+## Secure storage
 
 Requirements:
 
- - [ ] Support iOS Secure Enclave for storing keys, passphrases, etc.
+ - [ ] Ability to store GPG/SSH keys, passphrases, IDs, passwords
+       (eg files/strings)
+ - [ ] Cross-platform compatibility (eg Android?)
+ - [ ] Highest security possible (eg iOS secure enclave / Touch ID)
+
+Support iOS Secure Enclave for storing keys, passphrases, etc.
 
 Options:
 
 TODO: Create this list
+
+* [Valet](https://github.com/Square/Valet): iOS keychain and secure TouchID-storage
 
 Links:
 
